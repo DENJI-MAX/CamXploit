@@ -16,6 +16,6 @@ __license__ = "AGPL-3.0"
 # ---------------------------------------------------------------------------
 ORG_NAME = "Bavon Security"
 __author__ = "Bavon Security"
-GITHUB_URL = "https://github.com/YOUR-USERNAME/CamXploit-Pro"
+GITHUB_URL = "https://github.com/DENJI-MAX/CamXploit"
 TAGLINE = "see what the cameras expose"
 TOOL_NAME = "CamXploit Pro"
