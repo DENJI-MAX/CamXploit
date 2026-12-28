@@ -1,18 +1,27 @@
 <div align="center">
 
-<img src="assets/camxploit-banner.svg" alt="Bavon Security / CamXploit Pro" width="100%">
+<img src="assets/camxploit-banner.svg" alt="Bavon Security | CamXploit Pro" width="100%">
 
-<h1>CAMXPLOIT PRO</h1>
-<h3>BAVON SECURITY EDITION</h3>
+<br>
+
+<h1>⚡ CAMXPLOIT PRO</h1>
+<h3>B A V O N&nbsp; S E C U R I T Y&nbsp; E D I T I O N</h3>
 
 <p><b>CCTV Exposure Assessment · Terminal Interface · Visual Security Reports</b></p>
 <p><i>See what the cameras expose.</i></p>
 
-<a href="https://github.com/DENJI-MAX/CamXploit"><img src="https://img.shields.io/badge/PROJECT-CAMXPLOIT-ff304f?style=for-the-badge&logo=github&logoColor=white" alt="Project"></a>
-<img src="https://img.shields.io/badge/RELEASE-FIRST_PUBLIC_RELEASE-171717?style=for-the-badge" alt="First public release">
-<img src="https://img.shields.io/badge/PYTHON-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+">
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS%20%7C%20LINUX-555555?style=for-the-badge" alt="Windows and Linux">
-<img src="https://img.shields.io/badge/LICENSE-AGPL--3.0-yellow?style=for-the-badge" alt="AGPL-3.0">
+<br>
+
+<a href="https://github.com/DENJI-MAX/CamXploit"><img src="https://img.shields.io/badge/GITHUB-DENJI--MAX%2FCAMXPLOIT-ff304f?style=for-the-badge&logo=github&logoColor=white"></a>
+<img src="https://img.shields.io/badge/RELEASE-FIRST_PUBLIC_RELEASE-242424?style=for-the-badge">
+<img src="https://img.shields.io/badge/VERSION-4.0.0-242424?style=for-the-badge">
+<img src="https://img.shields.io/badge/PYTHON-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/OS-WINDOWS%20%7C%20LINUX-555555?style=for-the-badge">
+<img src="https://img.shields.io/badge/LICENSE-AGPL--3.0-yellow?style=for-the-badge">
+
+<br><br>
+
+<strong>◈ FIRST PUBLIC RELEASE · BAVON SECURITY ◈</strong>
 
 </div>
 
@@ -20,67 +29,75 @@
 
 <div align="center">
 
-### ⚠️ AUTHORIZED SECURITY TESTING ONLY
+### <img src="https://img.shields.io/badge/IMPORTANT-AUTHORIZED_TESTING_ONLY-f5a623?style=flat-square">
 
 **Use CamXploit only on devices and networks you own, or where you have explicit written permission.**
 
 </div>
 
-> **Release identity:** This repository represents the **first publicly distributed release** of CamXploit Pro. The application identifies itself as version **4.0.0**. This page documents that release; it is not an announcement of a newer version.
+> **Release note:** This repository represents the **first publicly distributed release** of CamXploit Pro. The application identifies itself as version **4.0.0**. This README documents that release and does not announce a newer version.
 
-## ◈ What is CamXploit?
-
-**CamXploit Pro** is a Python-based CCTV exposure-assessment project from **Bavon Security**. It brings service observations, device identification clues, configuration findings, risk summaries, and report generation together in a terminal-driven workflow.
-
-The project is designed to make assessment results easier to review. Instead of leaving observations scattered across terminal output, CamXploit can organize findings into structured summaries and a standalone HTML report.
+## ◈ Navigation
 
 <div align="center">
 
-| TERMINAL EXPERIENCE | REPORTING EXPERIENCE |
-|:---:|:---:|
-| Interactive text interface | Standalone HTML report |
-| Organized assessment output | Structured finding summaries |
-| Clear status and risk presentation | JSON and CSV data exports |
+| [Overview](#-overview) | [Showcase](#-visual-showcase) | [Features](#-features) | [Install](#-installation) |
+|:---:|:---:|:---:|:---:|
+| [Launch](#-launch) | [Reports](#-report-preview) | [Project layout](#-project-layout) | [License](#-license) |
 
 </div>
 
-## ◈ Visual identity
+## ◈ Overview
+
+**CamXploit Pro** is a Python-based CCTV exposure-assessment project from **Bavon Security**. It brings service observations, device-identification clues, configuration findings, risk summaries, and report generation together in a terminal-driven workflow.
+
+The goal is to make assessment results easier to review. Instead of leaving observations scattered across terminal output, CamXploit can organize findings into structured summaries and a standalone HTML report.
 
 <div align="center">
 
-### BAVON SECURITY · BRAND MARK
-
-<img src="assets/camxploit-preview-mark-fixed%20(2).png" alt="Bavon Security logo mark" width="520">
-
-### CAMXPLOIT PRO · TERMINAL SPLASH
-
-<img src="assets/camxploit-preview-skull-fixed.png" alt="CamXploit Pro skull terminal artwork" width="720">
-
-### CAMXPLOIT PRO · HTML EXPOSURE REPORT
-
-<img src="assets/preview-report.png" alt="CamXploit Pro sample HTML exposure report" width="100%">
-
-<sub>Preview images are included in the repository under <code>assets/</code>.</sub>
+| <img src="https://img.shields.io/badge/01-TERMINAL-ff304f?style=flat-square"> | <img src="https://img.shields.io/badge/02-ANALYSIS-ff304f?style=flat-square"> | <img src="https://img.shields.io/badge/03-REPORTS-ff304f?style=flat-square"> |
+|:---:|:---:|:---:|
+| Interactive text interface | Organized assessment observations | Browser-readable HTML output |
 
 </div>
 
-The application uses a dark terminal aesthetic with red accents and Bavon Security ASCII artwork. Its report view follows the same visual direction: a dark interface, high-contrast severity indicators, summary cards, charts, and remediation notes.
+## ◈ Visual showcase
 
-The report is intended to help an authorized operator review the results of an assessment and decide which defensive configuration issues should be addressed first.
+<div align="center">
 
-## ◈ Highlights
+### 01 / BAVON SECURITY · BRAND MARK
+
+<img src="assets/camxploit-preview-mark-fixed%20(2).png" alt="Bavon Security brand mark" width="560">
+
+<br>
+
+### 02 / CAMXPLOIT PRO · TERMINAL SPLASH
+
+<img src="assets/camxploit-preview-skull-fixed.png" alt="CamXploit Pro terminal artwork" width="760">
+
+<br>
+
+### 03 / CAMXPLOIT PRO · HTML REPORT
+
+<img src="assets/preview-report.png" alt="CamXploit Pro HTML exposure report preview" width="100%">
+
+<sub>Visual previews from the first public release.</sub>
+
+</div>
+
+## ◈ Features
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🖥 Terminal interface
+<h3>🖥 Terminal interface</h3>
 A terminal-based control panel with a consistent visual theme and structured output.
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 Device observations
+<h3>📡 Device observations</h3>
 Organizes device and service identification information collected during an authorized assessment.
 
 </td>
@@ -88,13 +105,13 @@ Organizes device and service identification information collected during an auth
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 Configuration review
+<h3>🧩 Configuration review</h3>
 Presents observations such as exposed interfaces, transport-security concerns, and reachable services.
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡 Risk overview
+<h3>🛡 Risk overview</h3>
 Groups findings by severity to make review and remediation prioritization easier.
 
 </td>
@@ -102,13 +119,13 @@ Groups findings by severity to make review and remediation prioritization easier
 <tr>
 <td width="50%" valign="top">
 
-### 📊 HTML report
+<h3>📊 HTML report</h3>
 Creates a browser-readable report with summary information, risk visualization, and finding details.
 
 </td>
 <td width="50%" valign="top">
 
-### 📁 Structured exports
+<h3>📁 Structured exports</h3>
 Supports report data in HTML, JSON, and CSV formats for review and record keeping.
 
 </td>
@@ -119,7 +136,7 @@ Supports report data in HTML, JSON, and CSV formats for review and record keepin
 
 ### Requirements
 
-| Requirement | Version / detail |
+| Component | Requirement |
 |:--|:--|
 | Python | 3.9 or newer |
 | Git | Required to clone the repository |
@@ -128,11 +145,12 @@ Supports report data in HTML, JSON, and CSV formats for review and record keepin
 
 The project dependencies are declared in `requirements.txt`. A virtual environment is recommended so the project's Python packages remain separate from other applications.
 
-### 🪟 Windows 10 / 11
+<details open>
+<summary><b>🪟 Windows 10 / 11</b></summary>
 
 1. Install Python and Git if they are not already installed.
 2. Open **PowerShell** or **Command Prompt**.
-3. Copy and run the following commands:
+3. Clone the repository and install the project:
 
 ```powershell
 git clone https://github.com/DENJI-MAX/CamXploit.git
@@ -148,24 +166,15 @@ pip install .
 python -m camxploit
 ```
 
-<details>
-<summary><b>Windows: if the Python launcher command is not recognized</b></summary>
-
-If `py -3` is unavailable but Python is installed and available in PATH, create the environment with:
-
-```powershell
-python -m venv .venv
-```
-
-Then continue with the activation and installation commands above.
+If `py -3` is unavailable but Python is installed and available in PATH, use `python -m venv .venv` to create the environment.
 
 </details>
 
-### 🐧 Linux
+<details>
+<summary><b>🐧 Linux</b></summary>
 
 1. Install Python 3, pip, Git, and the virtual-environment package using your distribution's package manager.
-2. Open a terminal.
-3. Copy and run:
+2. Open a terminal and run:
 
 ```bash
 git clone https://github.com/DENJI-MAX/CamXploit.git
@@ -181,42 +190,42 @@ pip install .
 python -m camxploit
 ```
 
-<details>
-<summary><b>Debian / Ubuntu: virtual environment support</b></summary>
-
 If Python reports that the venv module is missing, install the `python3-venv` package for your installed Python version, then repeat the environment-creation command.
 
 </details>
 
-## ◈ Launching the application
+## ◈ Launch
 
-After installation, the application can be started from the repository directory while the virtual environment is active:
+After installation, start the application from the repository directory while the virtual environment is active:
 
 ```bash
 python -m camxploit
 ```
 
-On Windows, activate the environment first:
+<details>
+<summary><b>▶ Start it again later</b></summary>
 
+You do not need to clone or install the project again.
+
+**Windows PowerShell**
 ```powershell
+cd CamXploit
 .venv\Scripts\activate
 python -m camxploit
 ```
 
-On Linux:
-
+**Linux**
 ```bash
+cd CamXploit
 source .venv/bin/activate
 python -m camxploit
 ```
 
+</details>
+
 When launched without a target argument, the application opens its interactive interface. Read the on-screen information carefully and make sure the assessment scope is authorized before proceeding.
 
-### Starting it again later
-
-You do not need to clone or install the project again. Open a terminal in the existing `CamXploit` folder, activate the virtual environment using the relevant command above, and launch the application.
-
-## ◈ Understanding the reports
+## ◈ Report preview
 
 CamXploit's report output is designed to make assessment results easier to understand and document.
 
@@ -229,7 +238,13 @@ CamXploit's report output is designed to make assessment results easier to under
 | Vulnerability references | Potential matches that need independent validation |
 | Remediation summary | Suggested defensive follow-up actions |
 
-**Important:** A fingerprint or vulnerability-database match is an indication for further verification, not proof that a device is vulnerable. Confirm findings through approved vendor documentation and a controlled, authorized process.
+<div align="center">
+
+<img src="assets/preview-report.png" alt="CamXploit HTML report" width="100%">
+
+</div>
+
+> **Validation note:** A fingerprint or vulnerability-database match is an indication for further verification, not proof that a device is vulnerable. Confirm findings through approved vendor documentation and a controlled, authorized process.
 
 ## ◈ Project layout
 
@@ -250,14 +265,17 @@ CamXploit/
 │   ├── report/
 │   └── vuln/
 ├── assets/
-│   └── camxploit-banner.svg
+│   ├── camxploit-banner.svg
+│   ├── camxploit-preview-mark-fixed (2).png
+│   ├── camxploit-preview-skull-fixed.png
+│   └── preview-report.png
 ├── requirements.txt
 ├── pyproject.toml
 ├── LICENSE
 └── README.md
 ```
 
-## ◈ Responsible use and limitations
+## ◈ Responsible use
 
 CamXploit is intended for legitimate security assessment and defensive review.
 
@@ -287,7 +305,7 @@ Install Git for your operating system, reopen the terminal, and retry the clone 
 <details>
 <summary><b>Could not activate the virtual environment</b></summary>
 
-Make sure the terminal is currently inside the `CamXploit` directory and that the `.venv` folder was created successfully. On PowerShell, an execution-policy setting may prevent activation scripts from running; use Command Prompt or consult the official Python documentation for the appropriate environment-specific solution.
+Make sure the terminal is inside the `CamXploit` directory and that the `.venv` folder was created successfully. On PowerShell, an execution-policy setting may prevent activation scripts from running; use Command Prompt or consult the official Python documentation for the appropriate environment-specific solution.
 
 </details>
 
@@ -316,9 +334,14 @@ This project is distributed under the **GNU Affero General Public License v3.0 (
 
 <div align="center">
 
-**BAVON SECURITY**  
-*See what the cameras expose.*
+<h3> B A V O N&nbsp; S E C U R I T Y </h3>
 
-<a href="https://github.com/DENJI-MAX/CamXploit">GitHub Repository</a>
+<i>See what the cameras expose.</i>
+
+<br><br>
+
+<a href="https://github.com/DENJI-MAX/CamXploit"><img src="https://img.shields.io/badge/VIEW_ON_GITHUB-CAMXPLOIT-ff304f?style=for-the-badge&logo=github&logoColor=white"></a>
+
+<sub>Built for authorized assessment · First public release</sub>
 
 </div>
