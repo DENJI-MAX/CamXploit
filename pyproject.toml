@@ -26,7 +26,7 @@ classifiers = [
 camxploit = "camxploit.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR-USERNAME/CamXploit-Pro"
+Homepage = "https://github.com/DENJI-MAX/CamXploit"
 
 [tool.setuptools.packages.find]
 include = ["camxploit*"]
