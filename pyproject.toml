@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camxploit-pro"
+version = "4.0.0"
+description = "CCTV exposure & vulnerability scanner with Rich cyberpunk UI, CIDR scanning, CVE fingerprinting, snapshots and graphical HTML reports."
+readme = "README.md"
+license = { text = "AGPL-3.0" }
+authors = [{ name = "Bavon Security" }]
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.28",
+    "rich>=13.0",
+]
+keywords = ["cctv", "cctv scanner", "camera", "security", "recon", "rtsp", "onvif"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU Affero General Public License v3",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+camxploit = "camxploit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR-USERNAME/CamXploit-Pro"
+
+[tool.setuptools.packages.find]
+include = ["camxploit*"]
