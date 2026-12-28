@@ -1,70 +1,74 @@
-<!-- CAMXPLOIT PRO | BAVON SECURITY EDITION -->
+# CamXploit Pro 4.0
+### Bavon Security Edition
+
 <div align="center">
 
-<img src="assets/camxploit-banner.svg" width="100%" alt="CamXploit Pro 4.0 - Bavon Security Edition" />
+![CamXploit banner](assets/camxploit-banner.svg)
 
-<br/>
+**A modular CCTV security-assessment toolkit with an interactive terminal interface and structured reporting.**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-AGPL--3.0-8b1e35?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-444444?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-8b1e35?style=for-the-badge)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-4.0-bb304b?style=for-the-badge)](#)
-
-**A modular CCTV security assessment toolkit with an interactive terminal panel and structured reports.**
 
 </div>
 
 ---
 
-## ✦ Overview
+## Overview
 
-CamXploit Pro 4.0 is the Bavon Security Edition of CamXploit. It brings camera-service discovery, device fingerprinting, configuration checks, risk summaries, and report generation together in a Python command-line application.
+CamXploit Pro brings camera-service discovery, device fingerprinting, configuration observations, risk summaries, and report generation into one Python command-line project.
 
-The project includes an interactive terminal menu as well as direct command-line execution. Results can be exported to HTML, JSON, and CSV for review and documentation.
+The planned workflow combines an interactive terminal menu with command-line options. Assessment results can be organized into **HTML, JSON, and CSV** reports for review and documentation.
 
-> **Authorized use only.** Use this software only on devices and networks that you own or are explicitly authorized in writing to assess. Do not scan public or third-party systems without permission. Follow local laws and your organization's rules of engagement.
+> [!IMPORTANT]
+> **Authorized environments only.** Use this project solely with devices and networks you own or have explicit written permission to assess. Never test public or third-party systems without authorization. Follow applicable laws and the agreed scope of work.
 
-## ✦ Highlights
+## Features at a glance
 
-- **Interactive terminal panel:** enter targets, adjust settings, rescan, and generate reports.
-- **Flexible target input:** individual IP addresses, IP:PORT values, CIDR notation, ranges, hostnames, and target files.
-- **Camera fingerprinting:** identify camera brands using available web responses and service banners.
-- **Security findings:** organize configuration observations and potential exposure indicators.
-- **CVE fingerprint matching:** surface possible matches for manual verification against the exact product and firmware version.
-- **RTSP and ONVIF checks:** inspect supported camera-service endpoints and protocol responses.
-- **Risk summary:** group findings by severity and provide remediation-oriented notes.
-- **Multiple report formats:** HTML, JSON, and CSV output.
-- **Bavon visual identity:** crimson-and-bone theme with selectable terminal logos.
+| Area | Description |
+| --- | --- |
+| Interactive terminal | Enter targets, adjust settings, review results, and create reports. |
+| Target input | Supports individual addresses, hostnames, and scoped target lists. |
+| Device fingerprinting | Organizes available service-banner and response information. |
+| Security observations | Highlights configuration concerns and potential exposure indicators. |
+| CVE matching | Surfaces possible product/version matches for manual verification. |
+| Protocol checks | Includes checks related to RTSP and ONVIF responses. |
+| Risk summaries | Groups observations by severity and provides remediation-oriented notes. |
+| Report formats | Exports findings as HTML, JSON, and CSV. |
+| Bavon interface | Crimson-and-bone visual theme with selectable terminal branding. |
 
-## ✦ Requirements
+## Requirements
 
-- Python 3.9 or newer
-- Windows, Linux, or another Python-compatible terminal environment
-- Network access to the authorized test environment
+- Python **3.9 or newer**
+- Windows or Linux
+- Network access to an authorized test environment
 
-## ✦ Installation
+## Installation
 
-Download the repository ZIP from GitHub and extract it. Open a terminal in the `CamXploit-Bavon` folder, then install the dependencies:
+1. Download the repository using **Code → Download ZIP**.
+2. Extract the archive.
+3. Open a terminal in the extracted project directory.
+4. Install the project dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-If `pip` is not recognized, try:
+If your system does not recognize `pip`, use:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-## ✦ Run the interactive menu
+## Launch
 
-From the project folder:
+Start the interactive terminal menu from the project directory:
 
 ```bash
 python -m camxploit
 ```
-
-The interactive menu lets you enter an authorized target, adjust settings, and create reports.
 
 To install the package for command-line use:
 
@@ -72,74 +76,80 @@ To install the package for command-line use:
 pip install .
 ```
 
-## ✦ Command-line use
+> **Repository note:** The current GitHub tree contains the README, license, and banner asset. The application source package and dependency manifest are not present in this commit yet, so the launch and installation commands will work once those project files have been added.
 
-For a single device or a specifically authorized test range:
+## Command-line options
 
-```bash
-python -m camxploit 192.168.1.64
-python -m camxploit 192.168.1.64:85
-python -m camxploit --file targets.txt --all
-python -m camxploit 192.168.1.64 --no-creds -y
-```
+The application is designed to provide options for:
 
-Only use range-based targets, credential checks, and snapshot collection inside a test environment for which you have explicit authorization.
-
-## ✦ Common options
-
-| Option | Description |
+| Option | Purpose |
 | --- | --- |
-| `-y` | Skip the interactive authorization confirmation |
-| `--no-creds` | Disable default-credential checks |
-| `--screenshots` | Save snapshots from reachable camera endpoints |
-| `--timeout 2` | Set the connection timeout in seconds |
-| `--threads 200` | Set the worker count |
-| `--logo skull` | Display the full skull logo |
-| `--logo mark` | Display the Bavon letter mark |
-| `--logo off` | Disable the logo |
-| `-o folder` | Choose the report output folder |
+| `-y` | Skip the interactive authorization confirmation. |
+| `--no-creds` | Disable default-credential checks. |
+| `--screenshots` | Save snapshots from reachable, authorized camera endpoints. |
+| `--timeout` | Configure the connection timeout. |
+| `--threads` | Configure worker concurrency. |
+| `--logo` | Choose the terminal logo style: `skull`, `mark`, or `off`. |
+| `-o` | Select the report output directory. |
 
-## ✦ Target file format
+Keep all testing within the written authorization scope. Avoid collecting images or device data unless they are necessary and explicitly permitted.
 
-A target file such as `targets.txt` contains one authorized IP, range, or CIDR entry per line. Lines beginning with `#` are treated as comments.
+## Target lists
 
-Example:
+For an authorized lab inventory, a target list can contain one approved device entry per line. Lines beginning with `#` are comments.
+
+Example format:
 
 ```text
-# Authorized lab devices
-192.168.1.64
-192.168.1.80
+# Authorized lab inventory
+# Add only systems covered by your permission
+192.0.2.10
+192.0.2.20
 ```
 
-## ✦ Reports
+The addresses above are documentation-only examples from the TEST-NET range and are not real public camera targets.
 
-Reports are saved in `camxploit_output` by default, or in the folder supplied with `-o`.
+## Reports
 
-- **HTML:** open the report in a browser for a visual summary.
-- **JSON:** structured output for programmatic review.
-- **CSV:** tabular findings for spreadsheets and other analysis tools.
+By default, report files are organized in `camxploit_output`, or in the directory selected with the output option.
 
-## ✦ Screenshots and visuals
+| Format | Best for |
+| --- | --- |
+| **HTML** | Reading a visual summary in a browser. |
+| **JSON** | Structured data and further processing. |
+| **CSV** | Reviewing tabular findings in spreadsheet software. |
 
-The repository includes a custom Bavon Security banner. The source archive provided for this update did not contain terminal screenshots or camera preview images, so no fabricated screenshots are presented as real application output. Add genuine screenshots from your own authorized lab to this section when available.
+Treat reports, network details, and any collected media as sensitive information. Store them securely and share them only with authorized people.
 
-## ✦ Responsible use
+## Visual identity
 
-- Obtain written permission before testing devices or networks you do not own.
-- Keep testing within the agreed scope and time window.
-- Treat snapshots, IP addresses, device details, and reports as sensitive information.
-- Do not publish scan results or camera images belonging to other people.
-- Verify CVE matches against the exact model and firmware before drawing conclusions.
+The Bavon Security Edition uses a crimson-and-bone visual theme and a custom project banner.
 
-## ✦ License and credits
+The current repository includes the banner asset. Genuine terminal screenshots may be added here in a future update; sample images should never be presented as real application output.
 
-This project includes its existing `LICENSE` file. Review that file for the applicable license terms. The package metadata identifies AGPL-3.0.
+## Responsible-use checklist
+
+- [ ] Obtain written permission before testing.
+- [ ] Confirm the exact devices and network ranges in scope.
+- [ ] Follow the approved testing window and rules of engagement.
+- [ ] Collect only the information needed for the assessment.
+- [ ] Protect reports, addresses, device details, and snapshots.
+- [ ] Verify possible CVE matches against the exact model and firmware.
+- [ ] Report findings responsibly and include practical remediation notes.
+
+## License
+
+This project includes a `LICENSE` file. Review it for the applicable terms. The project metadata identifies **AGPL-3.0**.
+
+## Credits
 
 **CamXploit Pro 4.0 · Bavon Security Edition**  
-Maintained by **DENJI-MAX**.
+Maintained by **[DENJI-MAX](https://github.com/DENJI-MAX)**.
 
 ---
 
 <div align="center">
-<sub>Built for authorized security assessment, clear reporting, and responsible research.</sub>
+
+*Built for authorized security assessment, clear reporting, and responsible research.*
+
 </div>
