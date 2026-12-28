@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">CamXploit Pro 4.0 Bavon Security Edition</title>
+<desc id="desc">Dark charcoal and crimson technical banner for CamXploit Pro.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090909"/><stop offset=".58" stop-color="#211719"/><stop offset="1" stop-color="#480f1c"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7f172b"/><stop offset="1" stop-color="#ef5268"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/><rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<path d="M0 300H1200" stroke="url(#line)" stroke-width="3" opacity=".9"/>
+<circle cx="1000" cy="170" r="115" fill="none" stroke="#d83a55" stroke-opacity=".18" stroke-width="2"/>
+<circle cx="1000" cy="170" r="82" fill="none" stroke="#d83a55" stroke-opacity=".25" stroke-width="2"/>
+<path d="M950 126l50-28 50 28v58l-50 29-50-29z" fill="none" stroke="#f1e8df" stroke-width="4" opacity=".9"/>
+<path d="M976 145h48M976 160h48M976 175h48" stroke="#e34b62" stroke-width="5" stroke-linecap="round"/>
+<text x="78" y="126" fill="#e9e1d8" font-family="Arial, sans-serif" font-size="24" letter-spacing="7">BAVON SECURITY EDITION</text>
+<text x="72" y="218" fill="#fff8f1" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="2">CAMXPLOIT</text>
+<text x="80" y="264" fill="#ef687b" font-family="Arial, sans-serif" font-size="25" letter-spacing="5">PRO 4.0  /  CCTV SECURITY ASSESSMENT</text>
+<text x="80" y="324" fill="#b9aaa5" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">OBSERVE  •  ASSESS  •  DOCUMENT  •  REMEDIATE</text>
+</svg>
