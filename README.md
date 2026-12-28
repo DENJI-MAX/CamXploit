@@ -50,11 +50,11 @@ The project is designed to make assessment results easier to review. Instead of 
 
 ### BAVON SECURITY · BRAND MARK
 
-<img src="assets/preview-logo-mark.png" alt="Bavon Security logo mark" width="520">
+<img src="assets/camxploit-preview-mark-fixed%20(2).png" alt="Bavon Security logo mark" width="520">
 
 ### CAMXPLOIT PRO · TERMINAL SPLASH
 
-<img src="assets/preview-logo-skull.png" alt="CamXploit Pro skull terminal artwork" width="720">
+<img src="assets/camxploit-preview-skull-fixed.png" alt="CamXploit Pro skull terminal artwork" width="720">
 
 ### CAMXPLOIT PRO · HTML EXPOSURE REPORT
 
