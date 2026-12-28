@@ -46,6 +46,24 @@ The project is designed to make assessment results easier to review. Instead of 
 
 ## ◈ Visual identity
 
+<div align="center">
+
+### BAVON SECURITY · BRAND MARK
+
+<img src="assets/preview-logo-mark.png" alt="Bavon Security logo mark" width="520">
+
+### CAMXPLOIT PRO · TERMINAL SPLASH
+
+<img src="assets/preview-logo-skull.png" alt="CamXploit Pro skull terminal artwork" width="720">
+
+### CAMXPLOIT PRO · HTML EXPOSURE REPORT
+
+<img src="assets/preview-report.png" alt="CamXploit Pro sample HTML exposure report" width="100%">
+
+<sub>Preview images are included in the repository under <code>assets/</code>.</sub>
+
+</div>
+
 The application uses a dark terminal aesthetic with red accents and Bavon Security ASCII artwork. Its report view follows the same visual direction: a dark interface, high-contrast severity indicators, summary cards, charts, and remediation notes.
 
 The report is intended to help an authorized operator review the results of an assessment and decide which defensive configuration issues should be addressed first.
